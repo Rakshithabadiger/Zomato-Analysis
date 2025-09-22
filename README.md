@@ -4,7 +4,7 @@
 The objective of this project is to analyze Zomato restaurant data to uncover insights about restaurant trends, customer preferences, and key factors influencing ratings and pricing. The goal is to help businesses, restaurant owners, and stakeholders make data-driven decisions for improving service quality, menu pricing, and customer satisfaction.
 
 ## Dataset used
-
+<a href="https://github.com/Rakshithabadiger/Zomato-Analysis/blob/main/Zomata%20-%20Copy.xlsx"> Data set </a>
 
 ## Process
 - Data Understanding
